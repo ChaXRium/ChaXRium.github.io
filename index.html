@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charith M. Rajapaksha – AI Undergraduate &amp; Developer, Sri Lanka</title>
+<meta name="description" content="Charith M. Rajapaksha (Charith Mihidinu Rajapaksha, R.M.C.M. Rajapaksha) is an AI undergraduate and developer in Colombo, Sri Lanka, working on computer vision and web projects.">
+<meta name="author" content="Charith M. Rajapaksha">
+<link rel="canonical" href="https://chaxrium.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Charith M. Rajapaksha – AI Undergraduate &amp; Developer">
+<meta property="og:description" content="AI undergraduate and developer in Colombo, Sri Lanka. Computer vision, optimisation and web projects.">
+<meta property="og:url" content="https://chaxrium.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f6fb2'/%3E%3Ctext x='16' y='22' font-size='16' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3ECR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Charith M. Rajapaksha",
+  "alternateName": ["Charith Mihidinu Rajapaksha", "R.M.C.M. Rajapaksha", "C. M. Rajapaksha"],
+  "url": "https://chaxrium.github.io/",
+  "jobTitle": "AI Undergraduate and Developer",
+  "address": { "@type": "PostalAddress", "addressLocality": "Colombo", "addressCountry": "LK" },
+  "sameAs": [
+    "https://github.com/ChaXRium",
+    "https://www.linkedin.com/in/charithmrajapaksha",
+    "https://www.facebook.com/charith.mihidinu.5"
+  ]
+}
+</script>
+
+<style>
+:root {
+  --bg: #f6f6f3;
+  --ink: #15191d;
+  --muted: #5d6770;
+  --line: #d9dcdc;
+  --accent: #1f6fb2;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1215; --ink: #e9edf0; --muted: #8f9aa3; --line: #26303a; --accent: #6cb4ee;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1215; --ink: #e9edf0; --muted: #8f9aa3; --line: #26303a; --accent: #6cb4ee;
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 400 1.0625rem/1.65 var(--body);
+  -webkit-font-smoothing: antialiased;
+}
+main { max-width: 44rem; margin: 0 auto; padding: 0 1.5rem 4rem; }
+a { color: var(--ink); text-decoration-color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+a:hover { color: var(--accent); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+.top { display: flex; justify-content: flex-end; padding: 1.25rem 0 0; }
+.top button {
+  font: 500 0.875rem var(--body); color: var(--muted); background: none;
+  border: 1px solid var(--line); border-radius: 999px; padding: 0.3rem 0.85rem; cursor: pointer;
+}
+.top button:hover { color: var(--ink); border-color: var(--muted); }
+
+/* Hero: the name is "detected" like an object in a vision model */
+.hero { padding: clamp(3.5rem, 12vw, 7rem) 0 3rem; }
+.detect { position: relative; display: inline-block; padding: 0.5rem 0.9rem 0.6rem; margin-left: -0.9rem; }
+.detect::before {
+  content: ""; position: absolute; inset: 0; border: 2px solid var(--accent);
+  transform-origin: top left; animation: draw 0.9s 0.3s cubic-bezier(.2,.7,.2,1) both;
+}
+.detect .tag {
+  position: absolute; left: -2px; bottom: 100%; margin-bottom: 2px;
+  background: var(--accent); color: var(--bg);
+  font: 600 0.75rem/1 var(--body); padding: 0.3rem 0.5rem; letter-spacing: 0.01em;
+  animation: tag 0.3s 1.1s both;
+}
+h1 {
+  margin: 0; font: 700 clamp(2.4rem, 9vw, 4.2rem)/1.02 var(--display);
+  letter-spacing: -0.025em;
+}
+@keyframes draw { from { clip-path: inset(0 100% 100% 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes tag { from { opacity: 0; } to { opacity: 1; } }
+
+.lede { margin: 1.75rem 0 0; font-size: 1.25rem; line-height: 1.5; max-width: 34rem; }
+.also { margin: 0.9rem 0 0; color: var(--muted); font-size: 0.95rem; }
+
+section { padding: 2.5rem 0 0; }
+h2 { margin: 0 0 1rem; font: 700 1.35rem/1.2 var(--display); letter-spacing: -0.01em; }
+p { margin: 0 0 1rem; max-width: 38rem; }
+
+.projects { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.projects li { border-bottom: 1px solid var(--line); }
+.projects a {
+  display: grid; grid-template-columns: 1fr auto; gap: 0.15rem 1.5rem;
+  padding: 1.1rem 0; text-decoration: none;
+}
+.projects a:hover .name { color: var(--accent); }
+.name { font: 600 1.05rem var(--body); }
+.lang { color: var(--muted); font-size: 0.875rem; text-align: right; align-self: start; padding-top: 0.15rem; }
+.desc { grid-column: 1 / -1; color: var(--muted); font-size: 0.975rem; max-width: 36rem; }
+
+.links { display: flex; flex-wrap: wrap; gap: 0.6rem 1.75rem; margin: 0; padding: 0; list-style: none; }
+
+footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.875rem; }
+
+@media (max-width: 30rem) {
+  .projects a { grid-template-columns: 1fr; }
+  .lang { text-align: left; order: 2; padding: 0; }
+  .desc { order: 3; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .detect::before, .detect .tag { animation: none; }
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><button id="theme" type="button" aria-label="Toggle light or dark theme">Theme</button></div>
+
+  <header class="hero">
+    <div class="detect">
+      <span class="tag" aria-hidden="true">person 0.98</span>
+      <h1>Charith M. Rajapaksha</h1>
+    </div>
+    <p class="lede">AI undergraduate and developer in Colombo, Sri Lanka. I build computer vision, optimisation and web projects.</p>
+    <p class="also">Also written as Charith Mihidinu Rajapaksha and R.M.C.M. Rajapaksha.</p>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I’m Charith Mihidinu Rajapaksha, an undergraduate studying Artificial Intelligence at NSBM Green University through the University of Plymouth programme. I like turning ideas into working code, from real-time gesture control with OpenCV to genetic algorithms and full web apps.</p>
+    <p>I’m also building the website for Nova, a company project I’m part of. My GitHub username is ChaXRium.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul class="projects">
+      <li>
+        <a href="https://github.com/ChaXRium/Dino-Hand-Controller-CV">
+          <span class="name">Dino Hand Controller</span><span class="lang">Python, OpenCV</span>
+          <span class="desc">A real-time, touchless gesture control system that plays the Chrome dino game with hand movements.</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/ChaXRium/cv-object-counting-pipeline">
+          <span class="name">Object Counting Pipeline</span><span class="lang">Python, Jupyter</span>
+          <span class="desc">An image processing and object counting pipeline built for the PUSL2101 Computer Vision coursework.</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/ChaXRium/TSP-GA-Optimization">
+          <span class="name">TSP Genetic Algorithm</span><span class="lang">Python</span>
+          <span class="desc">A genetic algorithm approach to the travelling salesman problem.</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/ChaXRium/Chess">
+          <span class="name">Chess</span><span class="lang">HTML</span>
+          <span class="desc">A chess game that runs in the browser.</span>
+        </a>
+      </li>
+    </ul>
+    <p style="margin-top:1rem"><a href="https://github.com/ChaXRium?tab=repositories">See all repositories on GitHub</a></p>
+  </section>
+
+  <section id="elsewhere">
+    <h2>Elsewhere</h2>
+    <ul class="links">
+      <li><a href="https://github.com/ChaXRium" rel="me">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/charithmrajapaksha" rel="me">LinkedIn</a></li>
+      <li><a href="https://www.facebook.com/charith.mihidinu.5" rel="me">Facebook</a></li>
+      <li><a href="https://chaxrium.github.io/Nova-web/">Nova</a></li>
+    </ul>
+  </section>
+
+  <footer>© <span id="y">2026</span> Charith M. Rajapaksha. Colombo, Sri Lanka.</footer>
+</main>
+
+<script>
+(function () {
+  try { document.getElementById("y").textContent = new Date().getFullYear(); } catch (e) {}
+  var root = document.documentElement, btn = document.getElementById("theme");
+  try { var saved = localStorage.getItem("theme"); if (saved) root.setAttribute("data-theme", saved); } catch (e) {}
+  btn.addEventListener("click", function () {
+    var dark = root.getAttribute("data-theme")
+      ? root.getAttribute("data-theme") === "dark"
+      : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var next = dark ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("theme", next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>
