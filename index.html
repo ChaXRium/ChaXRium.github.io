@@ -1,210 +1,113 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Charith M. Rajapaksha – AI Undergraduate &amp; Developer, Sri Lanka</title>
-<meta name="description" content="Charith M. Rajapaksha (Charith Mihidinu Rajapaksha, R.M.C.M. Rajapaksha) is an AI undergraduate and developer in Colombo, Sri Lanka, working on computer vision and web projects.">
-<meta name="author" content="Charith M. Rajapaksha">
-<link rel="canonical" href="https://chaxrium.github.io/">
-<meta property="og:type" content="profile">
-<meta property="og:title" content="Charith M. Rajapaksha – AI Undergraduate &amp; Developer">
-<meta property="og:description" content="AI undergraduate and developer in Colombo, Sri Lanka. Computer vision, optimisation and web projects.">
-<meta property="og:url" content="https://chaxrium.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f6fb2'/%3E%3Ctext x='16' y='22' font-size='16' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3ECR%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Charith M. Rajapaksha",
-  "alternateName": ["Charith Mihidinu Rajapaksha", "R.M.C.M. Rajapaksha", "C. M. Rajapaksha"],
-  "url": "https://chaxrium.github.io/",
-  "jobTitle": "AI Undergraduate and Developer",
-  "address": { "@type": "PostalAddress", "addressLocality": "Colombo", "addressCountry": "LK" },
-  "sameAs": [
-    "https://github.com/ChaXRium",
-    "https://www.linkedin.com/in/charithmrajapaksha",
-    "https://www.facebook.com/charith.mihidinu.5"
-  ]
-}
-</script>
-
-<style>
-:root {
-  --bg: #f6f6f3;
-  --ink: #15191d;
-  --muted: #5d6770;
-  --line: #d9dcdc;
-  --accent: #1f6fb2;
-  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
-  --body: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
-  color-scheme: light;
-  box-sizing: border-box;
-  padding-top: env(safe-area-inset-top, 0px);
-  padding-bottom: env(safe-area-inset-bottom, 0px);
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #0e1215; --ink: #e9edf0; --muted: #8f9aa3; --line: #26303a; --accent: #6cb4ee;
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --bg: #0e1215; --ink: #e9edf0; --muted: #8f9aa3; --line: #26303a; --accent: #6cb4ee;
-  color-scheme: dark;
-}
-*, *::before, *::after { box-sizing: border-box; }
-html { scroll-padding-top: env(safe-area-inset-top, 0px); }
-body {
-  margin: 0; background: var(--bg); color: var(--ink);
-  font: 400 1.0625rem/1.65 var(--body);
-  -webkit-font-smoothing: antialiased;
-}
-main { max-width: 44rem; margin: 0 auto; padding: 0 1.5rem 4rem; }
-a { color: var(--ink); text-decoration-color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
-a:hover { color: var(--accent); }
-a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
-
-.top { display: flex; justify-content: flex-end; padding: 1.25rem 0 0; }
-.top button {
-  font: 500 0.875rem var(--body); color: var(--muted); background: none;
-  border: 1px solid var(--line); border-radius: 999px; padding: 0.3rem 0.85rem; cursor: pointer;
-}
-.top button:hover { color: var(--ink); border-color: var(--muted); }
-
-/* Hero: the name is "detected" like an object in a vision model */
-.hero { padding: clamp(3.5rem, 12vw, 7rem) 0 3rem; }
-.detect { position: relative; display: inline-block; padding: 0.5rem 0.9rem 0.6rem; margin-left: -0.9rem; }
-.detect::before {
-  content: ""; position: absolute; inset: 0; border: 2px solid var(--accent);
-  transform-origin: top left; animation: draw 0.9s 0.3s cubic-bezier(.2,.7,.2,1) both;
-}
-.detect .tag {
-  position: absolute; left: -2px; bottom: 100%; margin-bottom: 2px;
-  background: var(--accent); color: var(--bg);
-  font: 600 0.75rem/1 var(--body); padding: 0.3rem 0.5rem; letter-spacing: 0.01em;
-  animation: tag 0.3s 1.1s both;
-}
-h1 {
-  margin: 0; font: 700 clamp(2.4rem, 9vw, 4.2rem)/1.02 var(--display);
-  letter-spacing: -0.025em;
-}
-@keyframes draw { from { clip-path: inset(0 100% 100% 0); } to { clip-path: inset(0 0 0 0); } }
-@keyframes tag { from { opacity: 0; } to { opacity: 1; } }
-
-.lede { margin: 1.75rem 0 0; font-size: 1.25rem; line-height: 1.5; max-width: 34rem; }
-.also { margin: 0.9rem 0 0; color: var(--muted); font-size: 0.95rem; }
-
-section { padding: 2.5rem 0 0; }
-h2 { margin: 0 0 1rem; font: 700 1.35rem/1.2 var(--display); letter-spacing: -0.01em; }
-p { margin: 0 0 1rem; max-width: 38rem; }
-
-.projects { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
-.projects li { border-bottom: 1px solid var(--line); }
-.projects a {
-  display: grid; grid-template-columns: 1fr auto; gap: 0.15rem 1.5rem;
-  padding: 1.1rem 0; text-decoration: none;
-}
-.projects a:hover .name { color: var(--accent); }
-.name { font: 600 1.05rem var(--body); }
-.lang { color: var(--muted); font-size: 0.875rem; text-align: right; align-self: start; padding-top: 0.15rem; }
-.desc { grid-column: 1 / -1; color: var(--muted); font-size: 0.975rem; max-width: 36rem; }
-
-.links { display: flex; flex-wrap: wrap; gap: 0.6rem 1.75rem; margin: 0; padding: 0; list-style: none; }
-
-footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.875rem; }
-
-@media (max-width: 30rem) {
-  .projects a { grid-template-columns: 1fr; }
-  .lang { text-align: left; order: 2; padding: 0; }
-  .desc { order: 3; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .detect::before, .detect .tag { animation: none; }
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b10">
+  <meta name="description" content="Charith Mihidinu Rajapaksha — AI undergraduate, developer and independent researcher exploring intelligent systems.">
+  <meta property="og:title" content="ChaXRium — Researching. Building. Exploring.">
+  <meta property="og:description" content="The digital workspace of Charith Mihidinu Rajapaksha.">
+  <meta property="og:type" content="website">
+  <title>ChaXRium — Charith Mihidinu Rajapaksha</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<main>
-  <div class="top"><button id="theme" type="button" aria-label="Toggle light or dark theme">Theme</button></div>
-
-  <header class="hero">
-    <div class="detect">
-      <span class="tag" aria-hidden="true">person 0.98</span>
-      <h1>Charith M. Rajapaksha</h1>
-    </div>
-    <p class="lede">AI undergraduate and developer in Colombo, Sri Lanka. I build computer vision, optimisation and web projects.</p>
-    <p class="also">Also written as Charith Mihidinu Rajapaksha and R.M.C.M. Rajapaksha.</p>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="ChaXRium home"><span class="brand-mark">C<span>×</span></span><span>ChaXRium<span class="accent">.</span></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav">
+      <a href="#about">About</a><a href="#research">Research</a><a href="#work">Projects</a><a href="#skills">Capabilities</a><a class="nav-contact" href="#contact">Let's connect <span>↗</span></a>
+    </nav>
   </header>
 
-  <section id="about">
-    <h2>About</h2>
-    <p>I’m Charith Mihidinu Rajapaksha, an undergraduate studying Artificial Intelligence at NSBM Green University through the University of Plymouth programme. I like turning ideas into working code, from real-time gesture control with OpenCV to genetic algorithms and full web apps.</p>
-    <p>I’m also building the website for Nova, a company project I’m part of. My GitHub username is ChaXRium.</p>
-  </section>
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> PERSONAL RESEARCH & DEVELOPMENT LOG <span class="eyebrow-id">[ CHX-001 ]</span></div>
+        <p class="hero-kicker">HELLO, I'M CHARITH.</p>
+        <h1>Curious about<br>what <span class="gradient-text">intelligence</span><br>can become<span class="accent">.</span></h1>
+        <p class="hero-intro">AI undergraduate, developer and independent researcher. I explore ideas at the intersection of intelligent systems, computation and the natural world — then turn the interesting ones into working experiments.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span>↘</span></a>
+          <a class="text-link" href="#about">A little about me <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span>BASED IN SRI LANKA</span><span class="meta-line"></span><span>AI · SOFTWARE · RESEARCH</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Abstract scientific visualization">
+        <div class="visual-top"><span>FIG. 01 / SYSTEM MAP</span><span class="live-label"><i></i> LIVE THINKING</span></div>
+        <div class="orbital">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+          <div class="core"><div class="core-inner"><span>CH</span><small>EXPLORER</small></div></div>
+          <span class="node node-one"></span><span class="node node-two"></span><span class="node node-three"></span><span class="node node-four"></span>
+          <span class="orbit-label label-a">COGNITION</span><span class="orbit-label label-b">COMPUTATION</span><span class="orbit-label label-c">BIOLOGY</span>
+        </div>
+        <div class="visual-bottom"><span>OBSERVE → MODEL → BUILD → REFINE</span><span>01 / 04</span></div>
+        <div class="visual-cross cross-a"></div><div class="visual-cross cross-b"></div>
+      </div>
+      <div class="hero-index">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
 
-  <section id="projects">
-    <h2>Projects</h2>
-    <ul class="projects">
-      <li>
-        <a href="https://github.com/ChaXRium/Dino-Hand-Controller-CV">
-          <span class="name">Dino Hand Controller</span><span class="lang">Python, OpenCV</span>
-          <span class="desc">A real-time, touchless gesture control system that plays the Chrome dino game with hand movements.</span>
-        </a>
-      </li>
-      <li>
-        <a href="https://github.com/ChaXRium/cv-object-counting-pipeline">
-          <span class="name">Object Counting Pipeline</span><span class="lang">Python, Jupyter</span>
-          <span class="desc">An image processing and object counting pipeline built for the PUSL2101 Computer Vision coursework.</span>
-        </a>
-      </li>
-      <li>
-        <a href="https://github.com/ChaXRium/TSP-GA-Optimization">
-          <span class="name">TSP Genetic Algorithm</span><span class="lang">Python</span>
-          <span class="desc">A genetic algorithm approach to the travelling salesman problem.</span>
-        </a>
-      </li>
-      <li>
-        <a href="https://github.com/ChaXRium/Chess">
-          <span class="name">Chess</span><span class="lang">HTML</span>
-          <span class="desc">A chess game that runs in the browser.</span>
-        </a>
-      </li>
-    </ul>
-    <p style="margin-top:1rem"><a href="https://github.com/ChaXRium?tab=repositories">See all repositories on GitHub</a></p>
-  </section>
+    <section class="ticker" aria-label="Areas of interest"><div class="ticker-track"><span>ARTIFICIAL INTELLIGENCE</span><b>✳</b><span>COMPUTATIONAL COGNITION</span><b>✳</b><span>SOFTWARE ENGINEERING</span><b>✳</b><span>COMPUTER VISION</span><b>✳</b><span>EXPERIMENTAL THINKING</span><b>✳</b><span>ARTIFICIAL INTELLIGENCE</span><b>✳</b><span>COMPUTATIONAL COGNITION</span><b>✳</b></div></section>
 
-  <section id="elsewhere">
-    <h2>Elsewhere</h2>
-    <ul class="links">
-      <li><a href="https://github.com/ChaXRium" rel="me">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/charithmrajapaksha" rel="me">LinkedIn</a></li>
-      <li><a href="https://www.facebook.com/charith.mihidinu.5" rel="me">Facebook</a></li>
-      <li><a href="https://chaxrium.github.io/Nova-web/">Nova</a></li>
-    </ul>
-  </section>
+    <section class="content-section section-shell" id="about">
+      <div class="section-heading"><div><span class="section-code">01 / PROFILE</span><h2>Not just writing code.<br><span class="muted-heading">Following questions.</span></h2></div><p class="section-aside">A little context about the person behind the experiments.</p></div>
+      <div class="about-grid">
+        <div class="about-main"><p class="large-copy">I'm <strong>Charith Mihidinu Rajapaksha</strong> — an Artificial Intelligence undergraduate at NSBM Green University, studying through the University of Plymouth programme.</p><p>I enjoy understanding how things work, pulling ideas apart and building them back into something useful. My work moves between software development, computer vision, optimisation and independent research into cognitive systems.</p><p>I don't see research and engineering as separate worlds. Good questions deserve experiments; good experiments deserve careful implementation.</p></div>
+        <div class="profile-panel">
+          <div class="panel-label">CURRENT PROFILE <span>●</span></div>
+          <div class="profile-row"><span>FOCUS</span><strong>AI & intelligent systems</strong></div>
+          <div class="profile-row"><span>ROLE</span><strong>Student · Developer · Researcher</strong></div>
+          <div class="profile-row"><span>LOCATION</span><strong>Sri Lanka</strong></div>
+          <div class="profile-row"><span>APPROACH</span><strong>Learn / Build / Test</strong></div>
+          <div class="profile-note"><span class="note-symbol">↗</span><span>Interested in ideas that connect disciplines and lead to something testable.</span></div>
+        </div>
+      </div>
+    </section>
 
-  <footer>© <span id="y">2026</span> Charith M. Rajapaksha. Colombo, Sri Lanka.</footer>
-</main>
+    <section class="research-section" id="research">
+      <div class="section-shell">
+        <div class="section-heading"><div><span class="section-code">02 / ACTIVE INQUIRY</span><h2>Questions worth<br><span class="muted-heading">working on.</span></h2></div><span class="status-chip"><i></i> IN DEVELOPMENT</span></div>
+        <article class="featured-research">
+          <div class="research-art">
+            <div class="research-art-grid"></div><div class="brain-lines"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="art-caption">PRATĪTYA / CONCEPTUAL SYSTEM MAP</div><div class="art-coord">06° 49' N<br>80° 02' E</div>
+          </div>
+          <div class="research-copy"><div class="project-topline"><span>INDEPENDENT RESEARCH</span><span>01 — ONGOING</span></div><h3>PRATĪTYA</h3><p class="research-subtitle">A biologically constrained computational cognitive architecture</p><p>An exploratory research project investigating whether principles from Theravāda Abhidhamma and biological systems can inform the design of computational cognitive architectures.</p><p>The work focuses on modelling relationships between mental factors, conditionality, cognitive processes and mind–matter interactions — with an emphasis on building and testing a computational system rather than making claims about artificial consciousness.</p><div class="tag-list"><span>COMPUTATIONAL COGNITION</span><span>THERAVĀDA ABHIDHAMMA</span><span>BIOLOGICAL CONSTRAINTS</span><span>PYTHON · RUST</span></div><a class="text-link" href="https://github.com/ChaXRium" target="_blank" rel="noreferrer">Research & code updates <span>↗</span></a></div>
+        </article>
+        <p class="research-footnote"><span>NOTE</span> PRATĪTYA is an ongoing investigation. Its architecture and hypotheses are evolving through implementation and testing.</p>
+      </div>
+    </section>
 
-<script>
-(function () {
-  try { document.getElementById("y").textContent = new Date().getFullYear(); } catch (e) {}
-  var root = document.documentElement, btn = document.getElementById("theme");
-  try { var saved = localStorage.getItem("theme"); if (saved) root.setAttribute("data-theme", saved); } catch (e) {}
-  btn.addEventListener("click", function () {
-    var dark = root.getAttribute("data-theme")
-      ? root.getAttribute("data-theme") === "dark"
-      : window.matchMedia("(prefers-color-scheme: dark)").matches;
-    var next = dark ? "light" : "dark";
-    root.setAttribute("data-theme", next);
-    try { localStorage.setItem("theme", next); } catch (e) {}
-  });
-})();
-</script>
+    <section class="content-section section-shell" id="work">
+      <div class="section-heading"><div><span class="section-code">03 / SELECTED WORK</span><h2>Experiments into<br><span class="muted-heading">working systems.</span></h2></div><p class="section-aside">A selection of projects across code, algorithms and interactive systems.</p></div>
+      <div class="filter-bar" role="group" aria-label="Filter projects"><button class="filter-button active" data-filter="all">ALL WORK <span>04</span></button><button class="filter-button" data-filter="vision">COMPUTER VISION</button><button class="filter-button" data-filter="algorithms">ALGORITHMS</button><button class="filter-button" data-filter="web">WEB & INTERACTIVE</button></div>
+      <div class="project-grid">
+        <article class="project-card" data-category="vision"><div class="project-art art-vision"><div class="camera-frame"><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span><div class="hand-figure">✋</div><div class="tracking-point p1"></div><div class="tracking-point p2"></div><div class="tracking-point p3"></div><span class="frame-readout">GESTURE DETECTED / 0.94</span></div></div><div class="project-info"><div class="project-meta"><span>COMPUTER VISION</span><span>01 / 04</span></div><h3>Dino Hand Controller</h3><p>A touchless Chrome Dino controller using Python and OpenCV. Hand gestures are detected from a webcam and translated into game controls.</p><div class="project-bottom"><span>PYTHON · OPENCV</span><a href="https://github.com/ChaXRium/Dino-Hand-Controller-CV" target="_blank" rel="noreferrer" aria-label="View Dino Hand Controller repository">VIEW REPO ↗</a></div></div></article>
+        <article class="project-card" data-category="vision"><div class="project-art art-count"><div class="count-canvas"><div class="count-object o1"></div><div class="count-object o2"></div><div class="count-object o3"></div><div class="count-object o4"></div><div class="count-object o5"></div><span class="count-label">OBJECTS FOUND <b>05</b></span></div></div><div class="project-info"><div class="project-meta"><span>COMPUTER VISION</span><span>02 / 04</span></div><h3>Object Counting Pipeline</h3><p>An image-processing and object-counting pipeline developed as part of computer vision coursework, exploring classification and detection workflows.</p><div class="project-bottom"><span>PYTHON · OPENCV · YOLO</span><a href="https://github.com/ChaXRium/cv-object-counting-pipeline" target="_blank" rel="noreferrer">VIEW REPO ↗</a></div></div></article>
+        <article class="project-card" data-category="algorithms"><div class="project-art art-algo"><div class="route-map"><svg viewBox="0 0 400 190" role="img" aria-label="Abstract route optimisation graph"><path d="M35 140 L95 42 L160 112 L225 30 L285 130 L355 55 L160 112 L35 140 M95 42 L285 130 M225 30 L355 55" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 5"/><path d="M35 140 L95 42 L225 30 L355 55 L285 130 L160 112 Z" fill="none" stroke="#5de3d2" stroke-width="3"/><g fill="#d5fff9"><circle cx="35" cy="140" r="5"/><circle cx="95" cy="42" r="5"/><circle cx="160" cy="112" r="5"/><circle cx="225" cy="30" r="5"/><circle cx="285" cy="130" r="5"/><circle cx="355" cy="55" r="5"/></g></svg><span class="route-label">OPTIMISED PATH / GEN 800</span></div></div><div class="project-info"><div class="project-meta"><span>EVOLUTIONARY COMPUTING</span><span>03 / 04</span></div><h3>TSP Genetic Algorithm</h3><p>An evolutionary approach to the travelling salesperson problem, using selection, crossover, mutation and local search to improve routes.</p><div class="project-bottom"><span>PYTHON · NUMPY · NUMBA</span><a href="https://github.com/ChaXRium/TSP-GA-Optimization" target="_blank" rel="noreferrer">VIEW REPO ↗</a></div></div></article>
+        <article class="project-card" data-category="web"><div class="project-art art-chess"><div class="chess-board" aria-hidden="true"><span>♜</span><span>♞</span><span>♝</span><span>♛</span><span>♚</span><span>♝</span><span>♞</span><span>♜</span><span>♟</span><span></span><span>♟</span><span></span><span></span><span>♟</span><span></span><span>♟</span></div><span class="chess-caption">STRATEGY / INTERACTION</span></div><div class="project-info"><div class="project-meta"><span>WEB DEVELOPMENT</span><span>04 / 04</span></div><h3>Browser Chess</h3><p>A browser-based chess project exploring interactive interfaces and game logic through a lightweight web implementation.</p><div class="project-bottom"><span>HTML · CSS · JAVASCRIPT</span><a href="https://github.com/ChaXRium/Chess" target="_blank" rel="noreferrer">VIEW REPO ↗</a></div></div></article>
+      </div>
+      <div class="all-work"><a class="button button-quiet" href="https://github.com/ChaXRium?tab=repositories" target="_blank" rel="noreferrer">Browse all repositories <span>↗</span></a></div>
+    </section>
+
+    <section class="capabilities-section" id="skills"><div class="section-shell"><div class="section-heading"><div><span class="section-code">04 / TOOLKIT</span><h2>Tools for turning<br><span class="muted-heading">ideas into reality.</span></h2></div><p class="section-aside">A growing toolkit. Always learning, always refining.</p></div><div class="capability-grid">
+      <div class="capability"><span class="cap-number">01</span><div><h3>Artificial Intelligence</h3><p>Machine learning concepts, LLM applications and computational approaches to intelligent systems.</p><div class="cap-tags">PYTHON / ML / LLMs</div></div></div>
+      <div class="capability"><span class="cap-number">02</span><div><h3>Computer Vision</h3><p>Image processing, object detection, gesture recognition and visual data pipelines.</p><div class="cap-tags">OPENCV / YOLO / NUMPY</div></div></div>
+      <div class="capability"><span class="cap-number">03</span><div><h3>Software Engineering</h3><p>Building practical applications, structuring code and connecting components into usable systems.</p><div class="cap-tags">PYTHON / RUST / C#</div></div></div>
+      <div class="capability"><span class="cap-number">04</span><div><h3>Web & Interfaces</h3><p>Responsive websites and interactive front-end experiences, from concept to deployment.</p><div class="cap-tags">HTML / CSS / JAVASCRIPT</div></div></div>
+      <div class="capability"><span class="cap-number">05</span><div><h3>Algorithms & Optimisation</h3><p>Exploring algorithmic problem-solving, evolutionary computation and optimisation methods.</p><div class="cap-tags">GENETIC ALGORITHMS / TSP</div></div></div>
+      <div class="capability"><span class="cap-number">06</span><div><h3>Research & Experimentation</h3><p>Reading across disciplines, forming hypotheses and testing ideas through working prototypes.</p><div class="cap-tags">MODELLING / TESTING / ITERATION</div></div></div>
+    </div></div></section>
+
+    <section class="contact-section section-shell" id="contact"><div class="contact-panel"><div class="contact-orbit"></div><span class="section-code">05 / OPEN CHANNEL</span><h2>Have a question,<br>idea or <span class="gradient-text">experiment?</span></h2><p>I'm interested in thoughtful conversations, research discussions and opportunities to build something meaningful.</p><div class="contact-actions"><a class="button button-primary" href="https://github.com/ChaXRium" target="_blank" rel="noreferrer">Find me on GitHub <span>↗</span></a><a class="button button-outline" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a></div><div class="contact-foot"><span>COLOMBO, SRI LANKA</span><span>RESPONSE CHANNEL: SOCIAL / GITHUB</span></div></div></section>
+  </main>
+  <footer class="footer section-shell"><a class="brand" href="#home"><span class="brand-mark">C<span>×</span></span><span>ChaXRium<span class="accent">.</span></span></a><span>BUILT WITH CURIOSITY · © <span id="year"></span></span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
 </body>
 </html>
