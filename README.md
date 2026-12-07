@@ -13,7 +13,8 @@ A responsive, dark research-lab style personal portfolio for Charith Mihidinu Ra
 ├── script.js
 ├── README.md
 └── assets/
-    └── favicon.svg
+    ├── favicon.svg
+    └── charith-portrait.webp
 ```
 
 ## Deploy to GitHub Pages
@@ -55,5 +56,6 @@ The project repository links currently included are:
 - Reduced-motion accessibility support
 - SEO description and social preview metadata
 - Custom SVG favicon
+- Personal portrait integrated into the hero panel
 
 Google Fonts are loaded from Google Fonts when available. System fallbacks are provided.
