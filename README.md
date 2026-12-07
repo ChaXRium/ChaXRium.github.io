@@ -1,58 +1,26 @@
-# ChaXRium — Interactive Research Lab
+# Nova Surfaces website
+React + TypeScript + Vite + Tailwind + Framer Motion.
 
-React-powered interactive personal portfolio for Charith Mihidinu Rajapaksha.
+## Commands
+- `npm install` then `npm run dev` for local development
+- `npm run build` creates `dist/` (also copies `404.html` so deep links work on GitHub Pages)
+- `npm run preview` serves the production build
 
-## Stack
-- React + Vite
-- Motion for React (`motion`) for scroll-linked parallax, reveal animations, layout transitions and modals
-- Lucide React icons
-- Custom responsive CSS
-- GitHub Pages deployment with GitHub Actions
+## Editing content
+Everything (phone, address, colours, projects, features) is in `src/content.ts`. Images are in `public/img/` as `.webp`.
+Anything marked `TODO` or "placeholder" needs real information.
 
-## Run locally
-Requires Node.js 20+.
+## Enquiry form (required before launch)
+1. Get a free access key at https://web3forms.com (enter the business email that should receive enquiries).
+2. Locally: copy `.env.example` to `.env` and set `VITE_WEB3FORMS_KEY`.
+3. On GitHub: Settings > Secrets and variables > Actions > New secret named `VITE_WEB3FORMS_KEY`.
+Web3Forms keys are designed to be public. Until a key is set, the form tells visitors it is not connected and points them to WhatsApp.
 
-```bash
-npm install
-npm run dev
-```
+## Deploy
+Repo Settings > Pages > Source: **GitHub Actions**. Push to `main`; the workflow builds and publishes to https://chaxrium.github.io/Nova-web/
 
-## Production build
-
-```bash
-npm run build
-npm run preview
-```
-
-Vite writes the static production website to `dist/`.
-
-## Deploy to GitHub Pages
-The included `.github/workflows/deploy.yml` builds and deploys the site automatically.
-
-1. Push these project files to the repository that publishes `https://chaxrium.github.io/` (normally `ChaXRium.github.io`).
-2. In GitHub, open **Settings → Pages**.
-3. Set **Build and deployment → Source** to **GitHub Actions**.
-4. Push to the `main` branch. The workflow installs packages, runs the Vite build and deploys `dist/`.
-5. Check the Actions tab. When the workflow succeeds, visit https://chaxrium.github.io/.
-
-If your default branch is not `main`, update the branch in `.github/workflows/deploy.yml`.
-
-## Interactions
-- Scroll progress indicator
-- Scroll-linked portrait parallax
-- Motion-powered section reveal animations
-- Animated orbital research illustration
-- Animated project filtering
-- Clickable project detail modals
-- Keyboard command palette with `Ctrl + K` / `⌘ + K` and `Escape`
-- Active navigation section
-- Responsive mobile navigation
-- Reduced-motion preference support
-
-## Personal details to verify
-- Replace the LinkedIn placeholder in `src/main.jsx` with your actual profile URL.
-- Add a public contact email if you want direct email contact.
-- Verify repository links and project descriptions.
-- Update the PRATĪTYA description as your research develops.
-
-Portrait: `public/assets/charith-portrait.webp`.
+## Docker
+- Development (live reload): `docker compose up dev` then open http://localhost:5173/Nova-web/
+- Production preview (nginx): `docker compose up --build prod` then open http://localhost:8080/Nova-web/
+- Form key for the prod image: put `VITE_WEB3FORMS_KEY=...` in `.env` before building.
+- Stop with Ctrl+C, then `docker compose down`.
